@@ -1,0 +1,246 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "teja",
+      "email": "teja@gmail.com",
+      "password": "123456"
+    },
+    {
+      "name": "J.Surya",
+      "email": "sjagguma@gitam.in",
+      "password": "Jsandhya@40",
+      "id": "jD7kc-aXLCE"
+    },
+    {
+      "name": "Surya Jaggumantri",
+      "email": "jaggumantrisurya@gmail.com",
+      "password": "Surya@14",
+      "id": "S_gfw1xOYTk"
+    },
+    {
+      "name": "Sowmika",
+      "email": "Sowmika@gmail.com",
+      "password": "Sowmika@25",
+      "id": "NFcw2Wnu9BE"
+    }
+  ],
+  "shoppings": [
+    {
+      "id": "1",
+      "name": "iPhone 16 Pro",
+      "country": "Apple",
+      "category": "Smartphone",
+      "budget": "Premium",
+      "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9",
+      "description": "Latest Apple flagship smartphone.",
+      "bestTimeToVisit": "In Stock",
+      "duration": "1 Year Warranty",
+      "rating": 4.9,
+      "price": 129999,
+      "language": "iOS",
+      "currency": "INR",
+      "famousFor": "Professional Photography",
+      "weather": "A18 Pro Chip",
+      "attractions": [
+        "48MP Camera",
+        "Titanium Design",
+        "Face ID",
+        "5G Support"
+      ],
+      "brand": "Iphone"
+    },
+    {
+      "id": "2",
+      "name": "Samsung Galaxy S25 Ultra",
+      "country": "Samsung",
+      "category": "Smartphone",
+      "budget": "Premium",
+      "image": "https://images.unsplash.com/photo-1598327105666-5b89351aff97",
+      "description": "Premium Android smartphone with AI features.",
+      "bestTimeToVisit": "In Stock",
+      "duration": "1 Year Warranty",
+      "rating": 4.8,
+      "price": 119999,
+      "language": "Android",
+      "currency": "INR",
+      "famousFor": "AI Features",
+      "weather": "Snapdragon Processor",
+      "attractions": [
+        "200MP Camera",
+        "AMOLED Display",
+        "Fast Charging",
+        "S Pen Support"
+      ],
+      "brand": "Samsung"
+    },
+    {
+      "id": "3",
+      "name": "Sony WH-1000XM5",
+      "country": "Sony",
+      "category": "Headphones",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e",
+      "description": "Industry-leading noise-cancelling headphones.",
+      "bestTimeToVisit": "In Stock",
+      "duration": "2 Year Warranty",
+      "rating": 4.7,
+      "price": 29999,
+      "language": "Bluetooth",
+      "currency": "INR",
+      "famousFor": "Noise Cancellation",
+      "weather": "30 Hours Battery",
+      "attractions": [
+        "ANC Technology",
+        "Quick Charge",
+        "Touch Controls",
+        "Premium Sound"
+      ],
+      "brand": "Sony"
+    },
+    {
+      "id": "4",
+      "name": "MacBook Air M4",
+      "country": "Apple",
+      "category": "Laptop",
+      "budget": "Premium",
+      "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQFJdKlLctFih3y4bFBFa12RaKgVR9ZzEwDCO8SKTrybzHg360g_kVLhpO5dmsJHQx7D-Kzpyac0-FbJ_ZS2ErmQ5oGzcO0dLmAMQJLa3A3xCVqfY6sDa5g",
+      "description": "Lightweight laptop powered by Apple's M4 chip.",
+      "bestTimeToVisit": "In Stock",
+      "duration": "1 Year Warranty",
+      "rating": 4.9,
+      "price": 149999,
+      "language": "macOS",
+      "currency": "INR",
+      "famousFor": "Performance and Battery Life",
+      "weather": "M4 Chip",
+      "attractions": [
+        "Retina Display",
+        "18 Hours Battery",
+        "Touch ID",
+        "Ultra Thin Design"
+      ],
+      "brand": "Mac"
+    },
+    {
+      "id": "5",
+      "name": "Dell XPS 15",
+      "country": "Dell",
+      "category": "Laptop",
+      "budget": "Premium",
+      "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853",
+      "description": "Powerful Windows laptop for professionals.",
+      "bestTimeToVisit": "In Stock",
+      "duration": "2 Year Warranty",
+      "rating": 4.8,
+      "price": 139999,
+      "language": "Windows",
+      "currency": "INR",
+      "famousFor": "InfinityEdge Display",
+      "weather": "Intel Core Ultra",
+      "attractions": [
+        "4K Display",
+        "Fast SSD",
+        "Premium Build",
+        "Backlit Keyboard"
+      ],
+      "brand": "Dell"
+    },
+    {
+      "id": "6",
+      "name": "Apple Watch Series 10",
+      "country": "Apple",
+      "category": "Smartwatch",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
+      "description": "Advanced smartwatch with health tracking.",
+      "bestTimeToVisit": "In Stock",
+      "duration": "1 Year Warranty",
+      "rating": 4.8,
+      "price": 49999,
+      "language": "watchOS",
+      "currency": "INR",
+      "famousFor": "Health Monitoring",
+      "weather": "S10 Chip",
+      "attractions": [
+        "Heart Rate Sensor",
+        "ECG",
+        "GPS",
+        "Water Resistant"
+      ],
+      "brand": "Apple"
+    },
+    {
+      "id": "7",
+      "name": "Canon EOS R10",
+      "country": "Canon",
+      "category": "Camera",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32",
+      "description": "Mirrorless camera for photography enthusiasts.",
+      "bestTimeToVisit": "In Stock",
+      "duration": "2 Year Warranty",
+      "rating": 4.7,
+      "price": 89999,
+      "language": "Digital",
+      "currency": "INR",
+      "famousFor": "Photography",
+      "weather": "24MP Sensor",
+      "attractions": [
+        "4K Video",
+        "Dual Pixel AF",
+        "Touch Screen",
+        "Wi-Fi Connectivity"
+      ],
+      "brand": "Canon"
+    },
+    {
+      "id": "8",
+      "name": "PlayStation 5",
+      "country": "Sony",
+      "category": "Gaming Console",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1606813907291-d86efa9b94db",
+      "description": "Next-generation gaming console from Sony.",
+      "bestTimeToVisit": "In Stock",
+      "duration": "1 Year Warranty",
+      "rating": 4.9,
+      "price": 54999,
+      "language": "Gaming OS",
+      "currency": "INR",
+      "famousFor": "High-End Gaming",
+      "weather": "AMD Ryzen Processor",
+      "attractions": [
+        "4K Gaming",
+        "Ray Tracing",
+        "DualSense Controller",
+        "Fast SSD"
+      ],
+      "brand": "PS"
+    },
+    {
+      "id": "9",
+      "name": "Samsung 55 Inch QLED TV",
+      "country": "Samsung",
+      "category": "Television",
+      "budget": "Medium",
+      "image": "https://images.unsplash.com/photo-1593784991095-a205069470b6",
+      "description": "Smart QLED TV with vibrant colors and 4K resolution.",
+      "bestTimeToVisit": "In Stock",
+      "duration": "3 Year Warranty",
+      "rating": 4.6,
+      "price": 74999,
+      "language": "Tizen OS",
+      "currency": "INR",
+      "famousFor": "4K Entertainment",
+      "weather": "Quantum Dot Technology",
+      "attractions": [
+        "4K UHD",
+        "Smart TV",
+        "Voice Assistant",
+        "HDR Support"
+      ],
+      "brand": "Samsung"
+    }
+  ]
+}
